@@ -1,1 +1,1 @@
-Welcome to the joemann wiki!
+Welcome to the joemann App. 
